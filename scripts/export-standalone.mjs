@@ -465,7 +465,7 @@ ${config.worker ? "npm run deploy:dry\n" : ""}\`\`\`
 
 ## License
 
-Adapter source code is MIT licensed. Judge problem content and trademarks are not relicensed by
+Adapter source code is licensed under [MITNC-1.0](${linkPrefix}LICENSE) (`LicenseRef-MITNC-1.0`). Judge problem content and trademarks are not relicensed by
 this repository.
 `;
 }
@@ -562,7 +562,7 @@ ${config.worker ? "npm run deploy:dry\n" : ""}\`\`\`
 
 ## 许可证
 
-适配器源码使用 MIT 许可证。题目内容和平台商标不因本仓库重新授权。
+适配器源码使用 [MITNC-1.0](${linkPrefix}LICENSE)（`LicenseRef-MITNC-1.0`）许可证。题目内容和平台商标不因本仓库重新授权。
 `;
 }
 

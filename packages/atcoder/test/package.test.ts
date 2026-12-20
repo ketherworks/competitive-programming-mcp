@@ -120,7 +120,7 @@ describe("AtCoder package deployment metadata", () => {
     expect(packageJson.files).toContain("wrangler.jsonc");
   });
 
-  test("ships substantive MIT license and read-only adapter documentation", async () => {
+  test("ships substantive MITNC-1.0 license and read-only adapter documentation", async () => {
     const packageJson = JSON.parse(await readFile(new URL("../package.json", import.meta.url), "utf8")) as {
       files: string[];
       license: string;
@@ -128,9 +128,9 @@ describe("AtCoder package deployment metadata", () => {
     const license = await readFile(new URL("../LICENSE", import.meta.url), "utf8");
     const readme = await readFile(new URL("../README.md", import.meta.url), "utf8");
 
-    expect(packageJson.license).toBe("MIT");
+    expect(packageJson.license).toBe("SEE LICENSE IN LICENSE");
     expect(packageJson.files).toEqual(expect.arrayContaining(["LICENSE", "README.md", "README.zh-CN.md"]));
-    expect(license).toContain("MIT License");
+    expect(license).toContain("MIT + NO CLAUDE License (MITNC-1.0)");
     expect(readme).toContain("anonymous read-only");
     expect(readme).toContain("No authentication, code execution, or submission tools");
     expect(readme).toContain("Do not use this server during ongoing ABC, ARC, or AGC contests");

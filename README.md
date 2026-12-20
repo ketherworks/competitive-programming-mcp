@@ -115,4 +115,4 @@ Current deployments, health URLs, and release smoke requirements (`tools/list` +
 
 ## License
 
-Adapter source code is MIT licensed. Problem statements, platform names, and trademarks remain subject to their respective owners' terms.
+Adapter source code is licensed under [MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`). Problem statements, platform names, and trademarks remain subject to their respective owners' terms.

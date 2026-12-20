@@ -70,4 +70,4 @@ wrangler deploy --dry-run
 
 ## 许可证
 
-适配器源码使用 MIT 许可证。AtCoder 题目内容遵循 [AtCoder 使用条款](https://atcoder.jp/tos)。
+适配器源码使用 [MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`）许可证。AtCoder 题目内容遵循 [AtCoder 使用条款](https://atcoder.jp/tos)。
